@@ -8,11 +8,11 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=libtool
 PKG_CPE_ID:=cpe:/a:gnu:libtool
-PKG_VERSION:=2.5.4
+PKG_VERSION:=2.6.2
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.xz
 PKG_SOURCE_URL:=@GNU/$(PKG_NAME)
-PKG_HASH:=f81f5860666b0bc7d84baddefa60d1cb9fa6fceb2398cc3baca6afaa60266675
+PKG_HASH:=2ef1067c16c97db930fd740cc9bc3d3ba9a583804ae5ac42cc3e8719e49e191e
 
 HOST_BUILD_PARALLEL:=1
 
@@ -22,6 +22,10 @@ export GNULIB_SRCDIR:=$(HOST_GNULIB_SRCDIR)
 
 HOST_CONFIGURE_VARS += \
 	lt_cv_sys_dlsearch_path=""
+
+HOST_MAKE_FLAGS += \
+	am__CONFIG_DISTCLEAN_FILES= \
+	CONFIG_STATUS_DEPENDENCIES=
 
 define Host/Bootstrap
 	( \
