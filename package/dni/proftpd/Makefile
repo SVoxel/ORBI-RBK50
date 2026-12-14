@@ -8,12 +8,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=proftpd
-PKG_VERSION:=1.3.9d
+PKG_VERSION:=1.3.9f
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=ftp://ftp.proftpd.org/distrib/source
-PKG_MD5SUM:=d7773e706687ffdaec3d56f285bd9aab
+PKG_MD5SUM:=87d35bf0ce26e3569310576272bc420a
 
 PKG_FIXUP:=autoreconf
 PKG_INSTALL:=1
