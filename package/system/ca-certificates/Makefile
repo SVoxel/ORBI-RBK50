@@ -7,13 +7,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=ca-certificates
-PKG_VERSION:=20260816
+PKG_VERSION:=20261130
 PKG_RELEASE:=1
 PKG_MAINTAINER:=
 
 PKG_SOURCE:=$(PKG_NAME)_$(PKG_VERSION).tar.xz
 PKG_SOURCE_URL:=http://ftp.debian.org/debian/pool/main/c/ca-certificates
-PKG_MD5SUM:=07f9151e0d2e7e4849362c768d61b76d
+PKG_MD5SUM:=4868583527d12040e8b85730e33baacc
 PKG_BUILD_DIR:=$(BUILD_DIR)/ca-certificates
 
 PKG_INSTALL:=1
