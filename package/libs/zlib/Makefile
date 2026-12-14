@@ -8,12 +8,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=zlib
-PKG_VERSION:=1.3.2
+PKG_VERSION:=1.4
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.xz
 PKG_SOURCE_URL:=https://github.com/madler/zlib/releases/download/v$(PKG_VERSION)
-PKG_MD5SUM:=be8a129ec5d60c5084911fd7ea16d84e
+PKG_MD5SUM:=ae8baba210d81247293bca36babcb429
 
 PKG_LICENSE:=Zlib
 PKG_LICENSE_FILES:=README
