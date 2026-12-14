@@ -4,22 +4,31 @@
  ACLOCAL_AMFLAGS = -I m4 -I gl/m4
  
  EXTRA_DIST = configure TODO LICENSE gl/m4/gnulib-cache.m4
--SUBDIRS = gl src doc tests
+-SUBDIRS = gl src tests
 +SUBDIRS = gl src
  
- gengetoptdoc_DATA = ChangeLog COPYING NEWS THANKS INSTALL README LICENSE
- 
+ if ENABLE_DOC
+ SUBDIRS += doc
 --- a/Makefile.in
 +++ b/Makefile.in
-@@ -593,7 +593,7 @@ top_builddir = @top_builddir@
+@@ -232,7 +232,7 @@
+   unique=`for i in $$list; do \
+     if test -f "$$i"; then echo $$i; else echo $(srcdir)/$$i; fi; \
+   done | $(am__uniquify_input)`
+-DIST_SUBDIRS = gl src tests doc
++DIST_SUBDIRS = gl src
+ am__DIST_COMMON = $(srcdir)/Makefile.in $(srcdir)/config.h.in \
+ 	$(top_srcdir)/build-aux/ar-lib \
+ 	$(top_srcdir)/build-aux/config.guess \
+@@ -957,7 +957,7 @@
  top_srcdir = @top_srcdir@
  ACLOCAL_AMFLAGS = -I m4 -I gl/m4
  EXTRA_DIST = configure TODO LICENSE gl/m4/gnulib-cache.m4
--SUBDIRS = gl src doc tests
-+SUBDIRS = gl src
- gengetoptdoc_DATA = ChangeLog COPYING NEWS THANKS INSTALL README LICENSE
- TARBALL = $(top_builddir)/gengetopt-$(PACKAGE_VERSION).tar.xz
- all: config.h
+-SUBDIRS = gl src tests $(am__append_1)
++SUBDIRS = gl src $(am__append_1)
+ 
+ # This does not work if placed into doc/Makefile.am.  Hm.
+ AM_DISTCHECK_DVI_TARGET = html
 --- a/src/Makefile.am
 +++ b/src/Makefile.am
 @@ -16,7 +16,7 @@
