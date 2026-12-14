@@ -22,7 +22,7 @@ Signed-off-by: Felix Fietkau <nbd@nbd.name>
 ---
 --- a/providers/implementations/ciphers/cipher_aes_gcm_siv.c
 +++ b/providers/implementations/ciphers/cipher_aes_gcm_siv.c
-@@ -140,6 +140,7 @@ static int ossl_aes_gcm_siv_cipher(void
+@@ -150,6 +150,7 @@
  {
      PROV_AES_GCM_SIV_CTX *ctx = (PROV_AES_GCM_SIV_CTX *)vctx;
      int error = 0;
@@ -30,7 +30,7 @@ Signed-off-by: Felix Fietkau <nbd@nbd.name>
  
      if (!ossl_prov_is_running())
          return 0;
-@@ -149,6 +150,9 @@ static int ossl_aes_gcm_siv_cipher(void
+@@ -159,6 +160,9 @@
          return 0;
      }
  
@@ -42,7 +42,7 @@ Signed-off-by: Felix Fietkau <nbd@nbd.name>
      if (outl != NULL && !error)
 --- a/providers/implementations/ciphers/cipher_aes_siv.c
 +++ b/providers/implementations/ciphers/cipher_aes_siv.c
-@@ -114,6 +114,7 @@ static int siv_cipher(void *vctx, unsign
+@@ -114,6 +114,7 @@
      size_t outsize, const unsigned char *in, size_t inl)
  {
      PROV_AES_SIV_CTX *ctx = (PROV_AES_SIV_CTX *)vctx;
@@ -50,7 +50,7 @@ Signed-off-by: Felix Fietkau <nbd@nbd.name>
  
      if (!ossl_prov_is_running())
          return 0;
-@@ -123,6 +124,9 @@ static int siv_cipher(void *vctx, unsign
+@@ -123,6 +124,9 @@
          return 0;
      }
  
