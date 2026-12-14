@@ -8,12 +8,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=cifs-utils
-PKG_VERSION:=7.8
+PKG_VERSION:=7.9
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.bz2
 PKG_SOURCE_URL:=https://download.samba.org/pub/linux-cifs/cifs-utils/
-PKG_MD5SUM:=a8f1b4fc9688a459f1570988116a3c3c
+PKG_MD5SUM:=cb1253a501b7468e63a9a5ab453565ba
 
 PKG_MAINTAINER:=
 PKG_LICENSE:=GPL-3.0-or-later
