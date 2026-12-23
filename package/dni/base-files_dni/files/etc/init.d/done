@@ -134,6 +134,7 @@ boot() {
 
 	[ "$(/bin/config get fwupgrade_performed)" = "1" ] && /bin/config set fwupgrade_performed=0
 	sysctl -w net.ipv4.neigh.default.gc_reap_limit=100
+	sysctl -w net.ipv6.neigh.default.gc_reap_limit=100
 	killall klogd
 	/sbin/klogd &
 	echo "restart klogd process" > /dev/console
